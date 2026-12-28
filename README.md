@@ -1,41 +1,55 @@
-<!-- Mission Control profile README, folder version. The images (all the elements and icons) are in mission-control/assets; each is a standalone SVG (text converted to outlines, animation built in). To show this theme on the profile, copy this file over the repo's README.md. -->
+<!-- Medieval profile README, folder version. The images (all the elements and icons) are in the medieval-profile folder at the top of the repo; each is a standalone SVG (text converted to outlines, animation built in). To show this theme on the profile, this text has to be the repo's README.md: copy alt-readme-medieval-profile.md over README.md. -->
 
 <p align="center">
-<img src="mission-control/assets/hero.svg" alt="Hero: a mission-control room. Flight controllers sit at their consoles in front of a giant wall display that shows a ringed planet with a small orbiter circling it, beside the name Vijit Agarwal, Software Engineer. I build full-stack products and wire AI into them. A phase readout steps through Learning, Building, Shipping." width="100%">
+<img src="medieval-profile/assets/hero.svg" alt="Vijit Agarwal. Software engineer. I build full-stack products and wire AI into them. Animated night battlefield: two cannons fire balls at a castle, its archers shoot arrows back, and armoured soldiers float overhead." width="100%">
 </p>
 
 <p align="center">
-<img src="mission-control/assets/plate-01.svg" alt="Section 01: Mission Brief, how I work" width="100%"><br>
-<img src="mission-control/assets/brief.svg" alt="Mission brief. I build full-stack products and treat the AI part like any other dependency: it gets an interface, limits and a retry policy. Mission log, Jul 2026: ML Engineering Intern, FlyRank. Six weeks in the company&#x27;s inaugural global AI internship cohort." width="100%">
+<img src="medieval-profile/assets/herald.svg" alt="Herald of the codebase. I build full-stack products and treat the AI part like any other dependency: it gets an interface, limits and a retry policy. Recently: an ML engineering internship at FlyRank, and DataDarshanam, which turns plain-English questions into dashboards." width="100%">
 </p>
 
 <p align="center">
-<img src="mission-control/assets/plate-02.svg" alt="Section 02: Payloads, what I have built" width="100%"><br>
-<a href="https://github.com/vijitagarwal/DataDarshanam"><img src="mission-control/assets/card-datadarshanam.svg" alt="Payload 01, DataDarshanam, status rebuilt. Ask in plain English, get an interactive dashboard and a short written takeaway. Stack: Next.js 16, FastAPI, Groq, Pandas, Plotly, TypeScript. Mission patch: an eye whose iris is a bar chart." width="49%"></a>
-<a href="https://github.com/vijitagarwal/FocusFriend"><img src="mission-control/assets/card-focusfriend.svg" alt="Payload 02, FocusFriend, status deployed. Focus tracker with a custom Focus Score and a real-time leaderboard. Stack: React, Node.js, Socket.io, Groq, Cloud Run, JavaScript. Mission patch: focus rings with a score arc." width="49%"></a><br>
-<a href="https://github.com/vijitagarwal/habithabitat"><img src="mission-control/assets/card-habithabitat.svg" alt="Payload 03, HabitHabitat, status live. Habit tracker and exam-prep cockpit on a custom useSyncExternalStore engine. Live on Vercel. Stack: TanStack Start, Supabase, Recharts, Vercel, TypeScript. Mission patch: a geodesic dome." width="49%"></a>
-<a href="https://github.com/vijitagarwal/examhabitat"><img src="mission-control/assets/card-examhabitat.svg" alt="Payload 04, ExamHabitat, status in progress. The multi-exam rebuild: the dashboard adapts to the exam you pick. In progress. Stack: TanStack Start, React 19, Supabase, Framer Motion, TypeScript. Mission patch: a hexagonal engine with four exam nodes." width="49%"></a>
+<a href="https://linkedin.com/in/agarwalvijit"><img src="medieval-profile/assets/btn-linkedin.svg" alt="LinkedIn: agarwalvijit" width="236"></a>
+<a href="https://x.com/VijitCodes"><img src="medieval-profile/assets/btn-x.svg" alt="X: @VijitCodes" width="236"></a>
+<a href="mailto:vijitagarwal123@gmail.com"><img src="medieval-profile/assets/btn-mail.svg" alt="Email vijitagarwal123@gmail.com" width="236"></a>
 </p>
 
 <p align="center">
-<img src="mission-control/assets/plate-03.svg" alt="Section 03: Subsystems, what I build with" width="100%"><br>
-<img src="mission-control/assets/subsystems.svg" alt="Subsystems: the tools I build with, laid out on a spacecraft cutaway. Propulsion (back end): FastAPI, Node.js, Express, Socket.io; Structure (languages): Python, TypeScript, JavaScript, Java, C++; Comms (front end): React, Next.js, Tailwind CSS, TanStack, Framer Motion; Power (data): PostgreSQL, Supabase, BigQuery, Neo4j; Avionics (AI / ML): Groq, scikit-learn, Pandas, Plotly; Ground (cloud + devops): Docker, Google Cloud, Vercel, GitHub Actions, Git." width="100%">
-</p>
-
-<!-- mission-control/assets/flight-path.svg is redrawn every day by .github/workflows/refresh-mission-control-profile.yml from the public contribution calendar; do not edit it by hand -->
-<p align="center">
-<img src="mission-control/assets/plate-04.svg" alt="Section 04: Flight Path, activity, last 12 months" width="100%"><br>
-<img src="mission-control/assets/flight-path.svg" alt="Flight path: the last twelve months of contributions drawn as a trajectory, one point per month, with the busiest month marked PEAK, plus the total, the peak month and the peak day. It is redrawn every day from the public GitHub contribution calendar." width="100%">
+<img src="medieval-profile/assets/plate-01.svg" alt="Section: Campaigns underway. what I am building and studying." width="100%"><br>
+<img src="medieval-profile/assets/campaigns.svg" alt="Campaigns underway. Building: DataDarshanam, plain-English questions in, dashboards out; ExamHabitat, one engine, many exams; second-brain, Markdown notes to a Neo4j knowledge graph. In training: ML from the math up; DSA and system design." width="100%">
 </p>
 
 <p align="center">
-<img src="mission-control/assets/footer.svg" alt="Working on something where the AI has to hold up inside a real product? Say hi." width="100%">
+<img src="medieval-profile/assets/plate-02.svg" alt="Section: Quests completed. projects shipped, each with its repo." width="100%"><br>
+<a href="https://github.com/vijitagarwal/DataDarshanam"><img src="medieval-profile/assets/card-datadarshanam.svg" alt="DataDarshanam, status rebuilt. Ask in plain English, get an interactive dashboard and a short written takeaway. Stack: Next.js 16, FastAPI, Groq, Pandas, Plotly, TypeScript." width="49%"></a>
+<a href="https://github.com/vijitagarwal/FocusFriend"><img src="medieval-profile/assets/card-focusfriend.svg" alt="FocusFriend, status deployed. Focus tracker with a custom Focus Score and a real-time leaderboard. Stack: React, Node.js, Socket.io, Groq, Cloud Run, JavaScript." width="49%"></a>
+<a href="https://github.com/vijitagarwal/habithabitat"><img src="medieval-profile/assets/card-habithabitat.svg" alt="HabitHabitat, status live. Habit tracker and exam-prep cockpit on a custom useSyncExternalStore engine. Live on Vercel. Stack: TanStack Start, Supabase, Recharts, Vercel, TypeScript." width="49%"></a>
+<a href="https://github.com/vijitagarwal/examhabitat"><img src="medieval-profile/assets/card-examhabitat.svg" alt="ExamHabitat, status in progress. The multi-exam rebuild: the dashboard adapts to the exam you pick. In progress. Stack: TanStack Start, React 19, Supabase, Framer Motion, TypeScript." width="49%"></a>
 </p>
 
 <p align="center">
-<a href="mailto:vijitagarwal123@gmail.com"><img src="mission-control/assets/btn-mail.svg" alt="Email vijitagarwal123@gmail.com" width="236"></a>
-<a href="https://linkedin.com/in/agarwalvijit"><img src="mission-control/assets/btn-linkedin.svg" alt="LinkedIn: agarwalvijit" width="236"></a>
-<a href="https://x.com/VijitCodes"><img src="mission-control/assets/btn-x.svg" alt="X: @VijitCodes" width="236"></a>
+<img src="medieval-profile/assets/plate-03.svg" alt="Section: The royal road. how a question travels through DataDarshanam." width="100%"><br>
+<img src="medieval-profile/assets/royal-road.svg" alt="Animated map of how a question travels through DataDarshanam: a messenger carries it from Next.js, the gatehouse, to FastAPI, the keep, which sends riders to Groq, the oracle, Pandas, the ledger, and Plotly, the mapmaker, then returns a chart and an insight." width="100%">
+</p>
+
+<p align="center">
+<img src="medieval-profile/assets/plate-04.svg" alt="Section: The armory. the tools I carry." width="100%"><br>
+<img src="medieval-profile/assets/armory.svg" alt="The armory: the tools I carry, each on a heater shield. Python, TypeScript, JavaScript, Java, C++, React, Next.js, Tailwind CSS, TanStack, Framer Motion, FastAPI, Node.js, Express, Socket.io, Groq, scikit-learn, Pandas, Plotly, PostgreSQL, Supabase, BigQuery, Neo4j, Docker, Google Cloud, Vercel, GitHub Actions, Git." width="100%">
+</p>
+
+<!-- castle-wall.svg (in medieval-profile) is redrawn every day by .github/workflows/refresh-medieval-profile.yml from the public contribution calendar; do not edit it by hand -->
+<p align="center">
+<img src="medieval-profile/assets/plate-05.svg" alt="Section: The castle wall. contributions in the last twelve months." width="100%"><br>
+<img src="medieval-profile/assets/castle-wall.svg" alt="The castle wall: one stone tower for each of the last twelve months, the busiest month flying a banner. It is redrawn every day from the public GitHub contribution calendar." width="100%">
+</p>
+
+<p align="center">
+<img src="medieval-profile/assets/plate-06.svg" alt="Section: The chronicle. where I have served." width="100%"><br>
+<img src="medieval-profile/assets/chronicle.svg" alt="The chronicle. Jul 2026: ML engineering intern at FlyRank. Six weeks in the company&#x27;s inaugural global AI internship cohort. 2026: Event coordinator for the Web/App Dev Sprint at OJAS 2026." width="100%">
+</p>
+
+<p align="center">
+<a href="mailto:vijitagarwal123@gmail.com"><img src="medieval-profile/assets/footer.svg" alt="Building something where the AI has to hold up inside a real product? Send a raven. A crimson wax seal reading 200 OK sits beside a golden raven carrying a letter." width="100%"></a>
 </p>
 
 <details>
@@ -45,27 +59,34 @@
 
 I build full-stack products and treat the AI part like any other dependency: it gets an interface, limits and a retry policy. Recently: an ML engineering internship at FlyRank, and DataDarshanam, which turns plain-English questions into dashboards.
 
-**Mission log:** Jul 2026, ML Engineering Intern at FlyRank (complete). Six weeks in the company's inaugural global AI internship cohort.
+**Building:** DataDarshanam (plain-English questions in, dashboards out); ExamHabitat (one engine, many exams); second-brain (Markdown notes to a Neo4j knowledge graph).
 
-**Projects**
+**In training:** ML from the math up; DSA and system design.
+
+**Quests completed**
 
 - [DataDarshanam](https://github.com/vijitagarwal/DataDarshanam) (Rebuilt): Ask in plain English, get an interactive dashboard and a short written takeaway. Built with Next.js 16, FastAPI, Groq, Pandas, Plotly, TypeScript.
 - [FocusFriend](https://github.com/vijitagarwal/FocusFriend) (Deployed): Focus tracker with a custom Focus Score and a real-time leaderboard. Built with React, Node.js, Socket.io, Groq, Cloud Run, JavaScript.
 - [HabitHabitat](https://github.com/vijitagarwal/habithabitat) (Live): Habit tracker and exam-prep cockpit on a custom useSyncExternalStore engine. Live on Vercel. Built with TanStack Start, Supabase, Recharts, Vercel, TypeScript.
-- [ExamHabitat](https://github.com/vijitagarwal/examhabitat) (In progress): The multi-exam rebuild: the dashboard adapts to the exam you pick. Built with TanStack Start, React 19, Supabase, Framer Motion, TypeScript.
+- [ExamHabitat](https://github.com/vijitagarwal/examhabitat) (In progress): The multi-exam rebuild: the dashboard adapts to the exam you pick. In progress. Built with TanStack Start, React 19, Supabase, Framer Motion, TypeScript.
 
-**Tools**
+**The royal road, how DataDarshanam answers a question:** the question leaves the browser (Next.js, the gatehouse) as `POST /query` and reaches FastAPI (the keep), which sends riders to Groq (the oracle) for the reasoning, Pandas (the ledger) for the analysis and Plotly (the mapmaker) for the charts, and sends back a chart plus a short insight.
 
-- Back end: FastAPI, Node.js, Express, Socket.io
+**The armory, tools I carry**
+
 - Languages: Python, TypeScript, JavaScript, Java, C++
 - Front end: React, Next.js, Tailwind CSS, TanStack, Framer Motion
-- Data: PostgreSQL, Supabase, BigQuery, Neo4j
+- Back end: FastAPI, Node.js, Express, Socket.io
 - AI / ML: Groq, scikit-learn, Pandas, Plotly
+- Data: PostgreSQL, Supabase, BigQuery, Neo4j
 - Cloud + DevOps: Docker, Google Cloud, Vercel, GitHub Actions, Git
 
-**Contributions, last 12 months:** drawn as a flight path with one point per month, the busiest month marked, with the total, the peak month and the peak day above it. It is redrawn every day from the public GitHub contribution calendar, so it is always current.
+**The castle wall, contributions in the last twelve months:** one stone tower per month, the busiest month flying a banner. It is redrawn every day from the public GitHub contribution calendar, so it is always current.
 
-**Working on something where the AI has to hold up inside a real product? Say hi.**
+**The chronicle**
+
+- Jul 2026: ML engineering intern at FlyRank. Six weeks in the company's inaugural global AI internship cohort.
+- 2026: Event coordinator for the Web/App Dev Sprint at OJAS 2026.
 
 **Contact:** [vijitagarwal123@gmail.com](mailto:vijitagarwal123@gmail.com) · [LinkedIn](https://linkedin.com/in/agarwalvijit) · [X (@VijitCodes)](https://x.com/VijitCodes)
 
